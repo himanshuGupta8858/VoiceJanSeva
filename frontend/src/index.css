@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  }
+}
+
+@keyframes pulseBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.voice-bar {
+  animation: pulseBar 0.85s ease-in-out infinite;
+}

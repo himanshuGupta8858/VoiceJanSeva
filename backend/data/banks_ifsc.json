@@ -1,0 +1,200 @@
+[
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank", "stete bank", "bharatiya state bank"],
+    "branch": "Sonari",
+    "city": "Sonari",
+    "district": "Charaideo",
+    "state": "Assam",
+    "ifsc": "SBIN0005123"
+  },
+  {
+    "bank_name": "Assam Gramin Vikash Bank",
+    "aliases": ["agvb", "gramin bank", "assam gramin", "vikash bank"],
+    "branch": "Sonari",
+    "city": "Sonari",
+    "district": "Charaideo",
+    "state": "Assam",
+    "ifsc": "PUNB0RRBAGB"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Rajapara",
+    "city": "Rajapara",
+    "district": "Kamrup",
+    "state": "Assam",
+    "ifsc": "SBIN0008341"
+  },
+  {
+    "bank_name": "Assam Gramin Vikash Bank",
+    "aliases": ["agvb", "gramin bank", "assam gramin"],
+    "branch": "Rajapara",
+    "city": "Rajapara",
+    "district": "Kamrup",
+    "state": "Assam",
+    "ifsc": "PUNB0AGVB02"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Dhemaji Pathar",
+    "city": "Dhemaji",
+    "district": "Dhemaji",
+    "state": "Assam",
+    "ifsc": "SBIN0006214"
+  },
+  {
+    "bank_name": "Assam Gramin Vikash Bank",
+    "aliases": ["agvb", "gramin bank", "assam gramin"],
+    "branch": "Dhemaji Pathar",
+    "city": "Dhemaji",
+    "district": "Dhemaji",
+    "state": "Assam",
+    "ifsc": "PUNB0AGVB03"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Borgaon",
+    "city": "Borgaon",
+    "district": "Darrang",
+    "state": "Assam",
+    "ifsc": "SBIN0007892"
+  },
+  {
+    "bank_name": "Assam Gramin Vikash Bank",
+    "aliases": ["agvb", "gramin bank", "assam gramin"],
+    "branch": "Borgaon",
+    "city": "Borgaon",
+    "district": "Darrang",
+    "state": "Assam",
+    "ifsc": "PUNB0AGVB04"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Namti",
+    "city": "Namti",
+    "district": "Sivasagar",
+    "state": "Assam",
+    "ifsc": "SBIN0007412"
+  },
+  {
+    "bank_name": "Assam Gramin Vikash Bank",
+    "aliases": ["agvb", "gramin bank", "assam gramin"],
+    "branch": "Namti",
+    "city": "Namti",
+    "district": "Sivasagar",
+    "state": "Assam",
+    "ifsc": "PUNB0AGVB05"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Khelua",
+    "city": "Khelua",
+    "district": "Sivasagar",
+    "state": "Assam",
+    "ifsc": "SBIN0009121"
+  },
+  {
+    "bank_name": "Assam Gramin Vikash Bank",
+    "aliases": ["agvb", "gramin bank", "assam gramin"],
+    "branch": "Khelua",
+    "city": "Khelua",
+    "district": "Sivasagar",
+    "state": "Assam",
+    "ifsc": "PUNB0AGVB06"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Bassi",
+    "city": "Jaipur",
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "ifsc": "SBIN0031045"
+  },
+  {
+    "bank_name": "Bank of Baroda",
+    "aliases": ["bob", "baroda bank", "bank of baroda"],
+    "branch": "Chomu",
+    "city": "Jaipur",
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "ifsc": "BARB0CHOMUX"
+  },
+  {
+    "bank_name": "Rajasthan Marudhara Gramin Bank",
+    "aliases": ["rmgb", "marudhara gramin", "gramin bank"],
+    "branch": "Mandor",
+    "city": "Jodhpur",
+    "district": "Jodhpur",
+    "state": "Rajasthan",
+    "ifsc": "RMGB0000101"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Bihta",
+    "city": "Patna",
+    "district": "Patna",
+    "state": "Bihar",
+    "ifsc": "SBIN0003456"
+  },
+  {
+    "bank_name": "Dakshin Bihar Gramin Bank",
+    "aliases": ["dbgb", "bihar gramin", "gramin bank"],
+    "branch": "Danapur",
+    "city": "Patna",
+    "district": "Patna",
+    "state": "Bihar",
+    "ifsc": "PUNB0MBGB06"
+  },
+  {
+    "bank_name": "Punjab National Bank",
+    "aliases": ["pnb", "punjab national"],
+    "branch": "Bodhgaya",
+    "city": "Gaya",
+    "district": "Gaya",
+    "state": "Bihar",
+    "ifsc": "PUNB0148200"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Mohanlalganj",
+    "city": "Lucknow",
+    "district": "Lucknow",
+    "state": "Uttar Pradesh",
+    "ifsc": "SBIN0001234"
+  },
+  {
+    "bank_name": "Bank of Baroda",
+    "aliases": ["bob", "baroda bank"],
+    "branch": "Pindra",
+    "city": "Varanasi",
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "ifsc": "BARB0PINDRA"
+  },
+  {
+    "bank_name": "State Bank of India",
+    "aliases": ["sbi", "state bank"],
+    "branch": "Berasia",
+    "city": "Bhopal",
+    "district": "Bhopal",
+    "state": "Madhya Pradesh",
+    "ifsc": "SBIN0004567"
+  },
+  {
+    "bank_name": "Bank of India",
+    "aliases": ["boi", "bank of india"],
+    "branch": "Mhow",
+    "city": "Indore",
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "ifsc": "BKID0008812"
+  }
+]

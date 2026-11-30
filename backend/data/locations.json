@@ -1,0 +1,371 @@
+{
+  "states": [
+    {
+      "name": "Assam",
+      "aliases": ["assam", "asam", "asom", "असम"],
+      "districts": [
+        {
+          "name": "Charaideo",
+          "blocks": [
+            {
+              "name": "Sonari",
+              "sewasetu_supported": true,
+              "villages": ["Borhat", "Suffry", "Bhojo", "Sapekhati", "Mahmora", "Tinkhong"]
+            }
+          ]
+        },
+        {
+          "name": "Kamrup",
+          "blocks": [
+            {
+              "name": "Rajapara",
+              "sewasetu_supported": true,
+              "villages": ["Rajapara", "Boko", "Chaygaon", "Goroimari", "Hajo", "Palashbari"]
+            }
+          ]
+        },
+        {
+          "name": "Dhemaji",
+          "blocks": [
+            {
+              "name": "Dhemaji Pathar",
+              "sewasetu_supported": true,
+              "villages": ["Dhemaji Pathar", "Gogamukh", "Bordoloni", "Sissiborgaon", "Machkhowa"]
+            }
+          ]
+        },
+        {
+          "name": "Darrang",
+          "blocks": [
+            {
+              "name": "Borgaon",
+              "sewasetu_supported": true,
+              "villages": ["Borgaon", "Sipajhar", "Mangaldai", "Dalgaon", "Kharupetia"]
+            }
+          ]
+        },
+        {
+          "name": "Sivasagar",
+          "blocks": [
+            {
+              "name": "Namti",
+              "sewasetu_supported": true,
+              "villages": ["Namti Chariali", "Amguri", "Gaurisagar", "Nazira", "Geleky"]
+            },
+            {
+              "name": "Khelua",
+              "sewasetu_supported": true,
+              "villages": ["Khelua", "Demow", "Joysagar", "Dikhowmukh", "Betbari"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "aliases": ["rajasthan", "rajesthan", "marwar", "राजस्थान"],
+      "districts": [
+        {
+          "name": "Jaipur",
+          "blocks": [
+            {
+              "name": "Bassi",
+              "sewasetu_supported": false,
+              "villages": ["Kanota", "Tunga", "Jatwara", "Banskho", "Toonga"]
+            },
+            {
+              "name": "Chomu",
+              "sewasetu_supported": false,
+              "villages": ["Samod", "Govindgarh", "Kala Dera", "Morija"]
+            }
+          ]
+        },
+        {
+          "name": "Jodhpur",
+          "blocks": [
+            {
+              "name": "Mandor",
+              "sewasetu_supported": false,
+              "villages": ["Banar", "Salawas", "Daijar", "Karwar"]
+            }
+          ]
+        },
+        {
+          "name": "Udaipur",
+          "blocks": [
+            {
+              "name": "Girwa",
+              "sewasetu_supported": false,
+              "villages": ["Sisarma", "Kaya", "Eklingpura", "Titardi"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bihar",
+      "aliases": ["bihar", "bihaar", "बिहार"],
+      "districts": [
+        {
+          "name": "Patna",
+          "blocks": [
+            {
+              "name": "Bihta",
+              "sewasetu_supported": false,
+              "villages": ["Amhara", "Katesar", "Pareo", "Sikandarpur"]
+            },
+            {
+              "name": "Danapur",
+              "sewasetu_supported": false,
+              "villages": ["Maner", "Sherpur", "Kothawan", "Usri"]
+            }
+          ]
+        },
+        {
+          "name": "Gaya",
+          "blocks": [
+            {
+              "name": "Bodhgaya",
+              "sewasetu_supported": false,
+              "villages": ["Bakrour", "Turi", "Mora", "Mastipur"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "aliases": ["uttar pradesh", "up", "u.p.", "उत्तर प्रदेश"],
+      "districts": [
+        {
+          "name": "Lucknow",
+          "blocks": [
+            {
+              "name": "Mohanlalganj",
+              "sewasetu_supported": false,
+              "villages": ["Nigoha", "Sisendi", "Gosainganj", "Kankaha"]
+            }
+          ]
+        },
+        {
+          "name": "Varanasi",
+          "blocks": [
+            {
+              "name": "Pindra",
+              "sewasetu_supported": false,
+              "villages": ["Phulpur", "Karkhiyaon", "Mangari", "Sindhora"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Madhya Pradesh",
+      "aliases": ["madhya pradesh", "mp", "m.p.", "मध्य प्रदेश"],
+      "districts": [
+        {
+          "name": "Bhopal",
+          "blocks": [
+            {
+              "name": "Berasia",
+              "sewasetu_supported": false,
+              "villages": ["Nazirabad", "Sohaya", "Dhamarra", "Bairagarh"]
+            }
+          ]
+        },
+        {
+          "name": "Indore",
+          "blocks": [
+            {
+              "name": "Mhow",
+              "sewasetu_supported": false,
+              "villages": ["Simrol", "Kodariya", "Manpur", "Hasalpur"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "aliases": ["maharashtra", "maharastra", "महाराष्ट्र"],
+      "districts": [
+        {
+          "name": "Pune",
+          "blocks": [
+            {
+              "name": "Haveli",
+              "sewasetu_supported": false,
+              "villages": ["Wagholi", "Loni Kalbhor", "Uruli Kanchan", "Khadakwasla"]
+            }
+          ]
+        },
+        {
+          "name": "Nagpur",
+          "blocks": [
+            {
+              "name": "Kamptee",
+              "sewasetu_supported": false,
+              "villages": ["Kamptee", "Koradi", "Yerkheda", "Ghogali"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jharkhand",
+      "aliases": ["jharkhand", "झारखंड", "झारखण्ड"],
+      "districts": [
+        {
+          "name": "Ranchi",
+          "blocks": [
+            {
+              "name": "Kanke",
+              "sewasetu_supported": false,
+              "villages": ["Kanke", "Pithoria", "Boreya", "Sukkurhuttu"]
+            }
+          ]
+        },
+        {
+          "name": "Dhanbad",
+          "blocks": [
+            {
+              "name": "Govindpur",
+              "sewasetu_supported": false,
+              "villages": ["Govindpur", "Barwadda", "Kalyanpur", "Ratanpur"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West Bengal",
+      "aliases": ["west bengal", "bengal", "paschim banga", "पश्चिम बंगाल"],
+      "districts": [
+        {
+          "name": "Bankura",
+          "blocks": [
+            {
+              "name": "Bishnupur",
+              "sewasetu_supported": false,
+              "villages": ["Bishnupur", "Joypur", "Radhanagar", "Ajodhya"]
+            }
+          ]
+        },
+        {
+          "name": "Bardhaman",
+          "blocks": [
+            {
+              "name": "Memari",
+              "sewasetu_supported": false,
+              "villages": ["Memari", "Satgachia", "Paharhati", "Bohar"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Karnataka",
+      "aliases": ["karnataka", "karnatak", "कर्नाटक"],
+      "districts": [
+        {
+          "name": "Mysuru",
+          "blocks": [
+            {
+              "name": "Nanjangud",
+              "sewasetu_supported": false,
+              "villages": ["Nanjangud", "Kalale", "Hullahalli", "Thandavapura"]
+            }
+          ]
+        },
+        {
+          "name": "Belagavi",
+          "blocks": [
+            {
+              "name": "Gokak",
+              "sewasetu_supported": false,
+              "villages": ["Gokak", "Konnur", "Mudalagi", "Arabhavi"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "aliases": ["tamil nadu", "tamilnadu", "तमिलनाडु"],
+      "districts": [
+        {
+          "name": "Madurai",
+          "blocks": [
+            {
+              "name": "Melur",
+              "sewasetu_supported": false,
+              "villages": ["Melur", "Keelavalavu", "Kottampatti", "Thiruvadavur"]
+            }
+          ]
+        },
+        {
+          "name": "Thanjavur",
+          "blocks": [
+            {
+              "name": "Pattukkottai",
+              "sewasetu_supported": false,
+              "villages": ["Pattukkottai", "Madukkur", "Peravurani", "Adirampattinam"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Odisha",
+      "aliases": ["odisha", "orissa", "ओडिशा"],
+      "districts": [
+        {
+          "name": "Cuttack",
+          "blocks": [
+            {
+              "name": "Salipur",
+              "sewasetu_supported": false,
+              "villages": ["Salipur", "Nischintakoili", "Mahanga", "Kishannagar"]
+            }
+          ]
+        },
+        {
+          "name": "Puri",
+          "blocks": [
+            {
+              "name": "Pipili",
+              "sewasetu_supported": false,
+              "villages": ["Pipili", "Delang", "Satyabadi", "Nimapada"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gujarat",
+      "aliases": ["gujarat", "gujrat", "गुजरात"],
+      "districts": [
+        {
+          "name": "Anand",
+          "blocks": [
+            {
+              "name": "Petlad",
+              "sewasetu_supported": false,
+              "villages": ["Petlad", "Sojitra", "Borsad", "Dharmaj"]
+            }
+          ]
+        },
+        {
+          "name": "Rajkot",
+          "blocks": [
+            {
+              "name": "Gondal",
+              "sewasetu_supported": false,
+              "villages": ["Gondal", "Jetpur", "Kotda Sangani", "Vasavad"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

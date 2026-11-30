@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "central_ignoaps",
+    "name_en": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय वृद्धावस्था पेंशन योजना",
+    "category": "pension",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹200–₹500 प्रति माह (₹2,400/वर्ष केंद्रीय सहायता)",
+    "annual_benefit_inr": 2400,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 60, "label_en": "Age 60 years or above", "label_hi": "आयु 60 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 100000, "label_en": "Low-income / BPL household (<= ₹1,00,000/yr)", "label_hi": "कम आय / बीपीएल परिवार (₹1,00,000/वर्ष से कम)"}
+    ],
+    "excludes": [
+      "central_ignwps",
+      "as_widow_pension",
+      "as_old_age_pension",
+      "rj_widow_pension",
+      "rj_old_age_pension",
+      "br_laxmibai_pension",
+      "br_vridhjan_pension",
+      "up_nirashrit_mahila_pension",
+      "up_old_age_pension"
+    ],
+    "priority": 40,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "age_proof", "name_en": "Age / Birth Certificate", "name_hi": "आयु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "income_cert", "name_en": "Income / BPL Certificate", "name_hi": "आय / बीपीएल प्रमाण पत्र"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "central_ignwps",
+    "name_en": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "name_hi": "इंदिरा गांधी राष्ट्रीय विधवा पेंशन योजना",
+    "category": "pension",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹300 प्रति माह (₹3,600/वर्ष केंद्रीय सहायता)",
+    "annual_benefit_inr": 3600,
+    "rules": [
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Widow status", "label_hi": "विधवा स्थिति"},
+      {"field": "age", "op": "gte", "value": 40, "label_en": "Age 40 years or above", "label_hi": "आयु 40 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 100000, "label_en": "Low-income / BPL household (<= ₹1,00,000/yr)", "label_hi": "कम आय / बीपीएल परिवार"}
+    ],
+    "excludes": [
+      "central_ignoaps",
+      "as_widow_pension",
+      "as_old_age_pension",
+      "rj_widow_pension",
+      "rj_old_age_pension",
+      "br_laxmibai_pension",
+      "br_vridhjan_pension",
+      "up_nirashrit_mahila_pension",
+      "up_old_age_pension"
+    ],
+    "priority": 50,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "death_cert_husband", "name_en": "Husband's Death Certificate", "name_hi": "पति का मृत्यु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "income_cert", "name_en": "Income / BPL Certificate", "name_hi": "आय / बीपीएल प्रमाण पत्र"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "central_pm_kisan",
+    "name_en": "PM-KISAN Samman Nidhi",
+    "name_hi": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN)",
+    "category": "agriculture",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹6,000 प्रति वर्ष (3 किस्तों में ₹2,000)",
+    "annual_benefit_inr": 6000,
+    "rules": [
+      {"field": "owns_agricultural_land", "op": "bool", "value": true, "label_en": "Owns cultivable agricultural land", "label_hi": "कृषि भूमि का स्वामित्व"},
+      {"field": "land_hectares", "op": "lte", "value": 2.0, "label_en": "Small/marginal holding (<= 2.0 hectares)", "label_hi": "लघु/सीमांत भूमि (2.0 हेक्टेयर तक)"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Annual income <= ₹2,50,000", "label_hi": "वार्षिक आय ₹2,50,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 85,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "land_record", "name_en": "Land Record / Khatauni / Jamabandi", "name_hi": "खतौनी / जमीन का पर्चा"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pm_jay",
+    "name_en": "Ayushman Bharat (PM-JAY)",
+    "name_hi": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना",
+    "category": "healthcare",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹5,00,000 प्रति वर्ष मुफ्त अस्पताल इलाज",
+    "annual_benefit_inr": 500000,
+    "rules": [
+      {"field": "annual_income_inr", "op": "lte", "value": 150000, "label_en": "Economically vulnerable household (<= ₹1,50,000/yr)", "label_hi": "कमजोर आय वर्ग परिवार (₹1,50,000/वर्ष तक)"}
+    ],
+    "excludes": [],
+    "priority": 95,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "ration_card", "name_en": "Ration Card / SECC Family ID", "name_hi": "राशन कार्ड / परिवार पहचान पत्र"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pm_ujjwala",
+    "name_en": "Pradhan Mantri Ujjwala Yojana (PMUY 2.0)",
+    "name_hi": "प्रधानमंत्री उज्ज्वला योजना (मुफ्त गैस कनेक्शन)",
+    "category": "energy",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "मुफ्त एलपीजी कनेक्शन + ₹3,600/वर्ष गैस सब्सिडी",
+    "annual_benefit_inr": 3600,
+    "rules": [
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Adult woman household applicant", "label_hi": "वयस्क महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 150000, "label_en": "Low-income household (<= ₹1,50,000/yr)", "label_hi": "कम आय परिवार"},
+      {"field": "has_ration_card", "op": "bool", "value": true, "label_en": "Valid Ration Card holder", "label_hi": "वैध राशन कार्ड उपलब्ध"}
+    ],
+    "excludes": [],
+    "priority": 75,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "ration_card", "name_en": "Ration Card", "name_hi": "राशन कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pm_awas_gramin",
+    "name_en": "Pradhan Mantri Awas Yojana – Gramin (PMAY-G)",
+    "name_hi": "प्रधानमंत्री आवास योजना (ग्रामीण)",
+    "category": "housing",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹1,20,000 पक्का मकान निर्माण सहायता",
+    "annual_benefit_inr": 120000,
+    "rules": [
+      {"field": "annual_income_inr", "op": "lte", "value": 120000, "label_en": "Annual household income <= ₹1,20,000", "label_hi": "वार्षिक आय ₹1,20,000 तक"},
+      {"field": "has_ration_card", "op": "bool", "value": true, "label_en": "Registered rural household / Ration card", "label_hi": "ग्रामीण राशन कार्डधारक परिवार"}
+    ],
+    "excludes": [],
+    "priority": 80,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "ration_card", "name_en": "Ration Card / Job Card", "name_hi": "राशन कार्ड / जॉब कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_mgnrega",
+    "name_en": "Mahatma Gandhi NREGA (MGNREGA)",
+    "name_hi": "महात्मा गांधी मनरेगा (100 दिन रोजगार गारंटी)",
+    "category": "employment",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "100 दिन का गारंटी रोजगार (~₹26,000/वर्ष)",
+    "annual_benefit_inr": 26000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 70, "label_en": "Age up to 70 years", "label_hi": "आयु 70 वर्ष तक"},
+      {"field": "occupation", "op": "in", "value": ["farmer", "daily_wage", "unemployed", "homemaker"], "label_en": "Rural manual/unskilled livelihood seeker", "label_hi": "ग्रामीण रोजगार इच्छुक नागरिक"}
+    ],
+    "excludes": [],
+    "priority": 65,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_nfsa_ration",
+    "name_en": "NFSA Subsidized Ration Card",
+    "name_hi": "राष्ट्रीय खाद्य सुरक्षा राशन कार्ड योजना",
+    "category": "food_security",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "मुफ्त/सस्ता अनाज (लगभग ₹7,200/वर्ष बचत)",
+    "annual_benefit_inr": 7200,
+    "rules": [
+      {"field": "annual_income_inr", "op": "lte", "value": 120000, "label_en": "Low-income household (<= ₹1,20,000/yr)", "label_hi": "कम आय परिवार"},
+      {"field": "has_ration_card", "op": "bool", "value": false, "label_en": "Does not currently hold a ration card", "label_hi": "वर्तमान में राशन कार्ड नहीं है"}
+    ],
+    "excludes": [],
+    "priority": 70,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"},
+      {"id": "residence_proof", "name_en": "Residence Proof", "name_hi": "निवास प्रमाण पत्र"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_sukanya_samriddhi",
+    "name_en": "Sukanya Samriddhi Yojana (SSY)",
+    "name_hi": "सुकन्या समृद्धि योजना (बेटी बचत योजना)",
+    "category": "girl_child",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "8.2% उच्च ब्याज + कर छूट (अनुमानित ₹12,000/वर्ष लाभ)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "family_status", "op": "contains", "value": "girl_child", "label_en": "Girl child under 10 in household", "label_hi": "परिवार में 10 वर्ष से कम आयु की बालिका"},
+      {"field": "dependents_count", "op": "gte", "value": 1, "label_en": "At least 1 dependent child", "label_hi": "कम से कम 1 आश्रित संतान"}
+    ],
+    "excludes": [],
+    "priority": 60,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Guardian Aadhaar / eKYC", "name_hi": "अभिभावक का आधार कार्ड"},
+      {"id": "birth_cert_girl", "name_en": "Girl Child Birth Certificate", "name_hi": "बालिका का जन्म प्रमाण पत्र"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_nsp_scholarship",
+    "name_en": "National Scholarship Portal (SC/ST/OBC)",
+    "name_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (SC/ST/OBC छात्रवृत्ति)",
+    "category": "education",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹10,000 प्रति वर्ष शिक्षा छात्रवृत्ति",
+    "annual_benefit_inr": 10000,
+    "rules": [
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "Currently enrolled student", "label_hi": "अध्ययनरत विद्यार्थी"},
+      {"field": "caste_category", "op": "in", "value": ["SC", "ST", "OBC"], "label_en": "Belongs to SC, ST, or OBC category", "label_hi": "SC, ST या OBC श्रेणी"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Family income <= ₹2,50,000/yr", "label_hi": "पारिवारिक आय ₹2,50,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 60,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "caste_cert", "name_en": "Caste Certificate", "name_hi": "जाति प्रमाण पत्र"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_pm_matru_vandana",
+    "name_en": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "name_hi": "प्रधानमंत्री मातृ वंदना योजना",
+    "category": "maternity",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹5,000 मातृत्व नकद सहायता",
+    "annual_benefit_inr": 5000,
+    "rules": [
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 19, "label_en": "Age 19 years or above", "label_hi": "आयु 19 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 45, "label_en": "Age 45 years or below", "label_hi": "आयु 45 वर्ष तक"},
+      {"field": "family_status", "op": "contains", "value": "pregnant_lactating", "label_en": "Pregnant or lactating mother", "label_hi": "गर्भवती या स्तनपान कराने वाली माता"}
+    ],
+    "excludes": [],
+    "priority": 70,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "mcp_card", "name_en": "Mother-Child Protection (MCP) Card", "name_hi": "मातृ-शिशु सुरक्षा कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pm_vishwakarma",
+    "name_en": "PM Vishwakarma Yojana",
+    "name_hi": "पीएम विश्वकर्मा कौशल व टूलकिट योजना",
+    "category": "skill_credit",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹15,000 टूलकिट सहायता + सस्ता ऋण",
+    "annual_benefit_inr": 15000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "occupation", "op": "eq", "value": "artisan", "label_en": "Traditional artisan or craftsperson", "label_hi": "पारंपरिक कारीगर / शिल्पकार"}
+    ],
+    "excludes": [],
+    "priority": 65,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "as_widow_pension",
+    "name_en": "Assam Chief Minister's Widow Pension Scheme",
+    "name_hi": "असम मुख्यमंत्री विधवा पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Assam",
+    "benefit_display_hi": "₹1,250 प्रति माह (₹15,000/वर्ष DBT)",
+    "annual_benefit_inr": 15000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Assam", "label_en": "Resident of Assam", "label_hi": "असम की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Widow status", "label_hi": "विधवा स्थिति"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 100000, "label_en": "Annual income <= ₹1,00,000", "label_hi": "वार्षिक आय ₹1,00,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "as_old_age_pension"],
+    "priority": 95,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "death_cert_husband", "name_en": "Husband's Death Certificate", "name_hi": "पति का मृत्यु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "residence_proof", "name_en": "Assam Residence Proof", "name_hi": "असम निवास प्रमाण पत्र"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "as_old_age_pension",
+    "name_en": "Assam Sarbajanin Briddha Pension Yojana",
+    "name_hi": "असम सार्वजनिन वृद्धावस्था पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Assam",
+    "benefit_display_hi": "₹1,000 प्रति माह (₹12,000/वर्ष DBT)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Assam", "label_en": "Resident of Assam", "label_hi": "असम का निवासी"},
+      {"field": "age", "op": "gte", "value": 60, "label_en": "Age 60 years or above", "label_hi": "आयु 60 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 100000, "label_en": "Annual income <= ₹1,00,000", "label_hi": "वार्षिक आय ₹1,00,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "as_widow_pension"],
+    "priority": 80,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "age_proof", "name_en": "Age Proof", "name_hi": "आयु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "as_orunodoi",
+    "name_en": "Assam Orunodoi 2.0 Scheme",
+    "name_hi": "असम ओरुनोदोई 2.0 परिवार सहायता योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Assam",
+    "benefit_display_hi": "₹1,250 प्रति माह (₹15,000/वर्ष महिला मुखिया सहायता)",
+    "annual_benefit_inr": 15000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Assam", "label_en": "Resident of Assam", "label_hi": "असम की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female head of household", "label_hi": "परिवार की महिला मुखिया"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 200000, "label_en": "Household income <= ₹2,00,000/yr", "label_hi": "वार्षिक आय ₹2,00,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 90,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "residence_proof", "name_en": "Assam Residence Proof", "name_hi": "निवास प्रमाण पत्र"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "rj_widow_pension",
+    "name_en": "Rajasthan Mukhyamantri Ekal Nari Samman Pension",
+    "name_hi": "राजस्थान मुख्यमंत्री एकल नारी सम्मान (विधवा) पेंशन",
+    "category": "pension",
+    "level": "state",
+    "state": "Rajasthan",
+    "benefit_display_hi": "₹1,150 प्रति माह (₹13,800/वर्ष DBT)",
+    "annual_benefit_inr": 13800,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Rajasthan", "label_en": "Resident of Rajasthan", "label_hi": "राजस्थान की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Widow / single woman status", "label_hi": "विधवा / एकल नारी स्थिति"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 48000, "label_en": "Annual income <= ₹48,000", "label_hi": "वार्षिक आय ₹48,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "rj_old_age_pension"],
+    "priority": 95,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar / Jan Aadhaar eKYC", "name_hi": "आधार / जन आधार ई-केवाईसी"},
+      {"id": "death_cert_husband", "name_en": "Husband's Death Certificate", "name_hi": "पति का मृत्यु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "rj_old_age_pension",
+    "name_en": "Rajasthan Mukhyamantri Vriddhajan Samman Pension",
+    "name_hi": "राजस्थान मुख्यमंत्री वृद्धजन सम्मान पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Rajasthan",
+    "benefit_display_hi": "₹1,000 प्रति माह (₹12,000/वर्ष DBT)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Rajasthan", "label_en": "Resident of Rajasthan", "label_hi": "राजस्थान का निवासी"},
+      {"field": "age", "op": "gte", "value": 55, "label_en": "Senior citizen (55+ women / 58+ men)", "label_hi": "वरिष्ठ नागरिक आयु"},
+      {"field": "annual_income_inr", "op": "lte", "value": 48000, "label_en": "Annual income <= ₹48,000", "label_hi": "वार्षिक आय ₹48,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "rj_widow_pension"],
+    "priority": 80,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar / Jan Aadhaar eKYC", "name_hi": "आधार / जन आधार"},
+      {"id": "age_proof", "name_en": "Age Proof", "name_hi": "आयु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "rj_palanhar",
+    "name_en": "Rajasthan Palanhar Yojana",
+    "name_hi": "राजस्थान पालनहार योजना",
+    "category": "child_welfare",
+    "level": "state",
+    "state": "Rajasthan",
+    "benefit_display_hi": "₹1,500/माह प्रति बच्चा (₹18,000/वर्ष)",
+    "annual_benefit_inr": 18000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Rajasthan", "label_en": "Resident of Rajasthan", "label_hi": "राजस्थान निवासी"},
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Widow / vulnerable guardian", "label_hi": "विधवा माता / अभिभावक"},
+      {"field": "dependents_count", "op": "gte", "value": 1, "label_en": "Has dependent school-age child", "label_hi": "आश्रित बच्चा उपलब्ध"},
+      {"field": "annual_income_inr", "op": "lte", "value": 120000, "label_en": "Annual income <= ₹1,20,000", "label_hi": "वार्षिक आय ₹1,20,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 75,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar / Jan Aadhaar", "name_hi": "आधार / जन आधार"},
+      {"id": "death_cert_husband", "name_en": "Father's Death Certificate", "name_hi": "पिता का मृत्यु प्रमाण पत्र"},
+      {"id": "school_cert", "name_en": "Child School Enrollment Certificate", "name_hi": "बच्चे का स्कूल प्रमाण पत्र"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "rj_chiranjeevi",
+    "name_en": "Mukhyamantri Ayushman Arogya (Chiranjeevi) Yojana",
+    "name_hi": "मुख्यमंत्री आयुष्मान आरोग्य (चिरंजीवी) स्वास्थ्य बीमा योजना",
+    "category": "healthcare",
+    "level": "state",
+    "state": "Rajasthan",
+    "benefit_display_hi": "₹25,00,000 तक मुफ्त स्वास्थ्य बीमा",
+    "annual_benefit_inr": 2500000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Rajasthan", "label_en": "Resident of Rajasthan", "label_hi": "राजस्थान निवासी"},
+      {"field": "annual_income_inr", "op": "lte", "value": 800000, "label_en": "NFSA / EWS / Low-income family", "label_hi": "पात्र राजस्थान परिवार"}
+    ],
+    "excludes": [],
+    "priority": 90,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Jan Aadhaar / Aadhaar Card", "name_hi": "जन आधार / आधार कार्ड"},
+      {"id": "ration_card", "name_en": "NFSA Ration Card", "name_hi": "राशन कार्ड"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "br_laxmibai_pension",
+    "name_en": "Bihar Laxmibai Social Security Widow Pension",
+    "name_hi": "बिहार लक्ष्मीबाई सामाजिक सुरक्षा विधवा पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Bihar",
+    "benefit_display_hi": "₹400 प्रति माह (₹4,800/वर्ष DBT)",
+    "annual_benefit_inr": 4800,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Bihar", "label_en": "Resident of Bihar", "label_hi": "बिहार की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Widow status", "label_hi": "विधवा स्थिति"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 60000, "label_en": "Annual income <= ₹60,000", "label_hi": "वार्षिक आय ₹60,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "br_vridhjan_pension"],
+    "priority": 90,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "death_cert_husband", "name_en": "Husband's Death Certificate", "name_hi": "पति का मृत्यु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "br_vridhjan_pension",
+    "name_en": "Bihar Mukhyamantri Vridhjan Pension Yojana (MVPY)",
+    "name_hi": "बिहार मुख्यमंत्री वृद्धजन पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Bihar",
+    "benefit_display_hi": "₹400–₹500 प्रति माह (₹4,800/वर्ष DBT)",
+    "annual_benefit_inr": 4800,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Bihar", "label_en": "Resident of Bihar", "label_hi": "बिहार का निवासी"},
+      {"field": "age", "op": "gte", "value": 60, "label_en": "Age 60 years or above", "label_hi": "आयु 60 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 120000, "label_en": "Low-income citizen", "label_hi": "पात्र वरिष्ठ नागरिक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "br_laxmibai_pension"],
+    "priority": 85,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "up_nirashrit_mahila_pension",
+    "name_en": "UP Nirashrit Mahila (Widow) Pension Yojana",
+    "name_hi": "उत्तर प्रदेश निराश्रित महिला (विधवा) पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Uttar Pradesh",
+    "benefit_display_hi": "₹1,000 प्रति माह (₹12,000/वर्ष DBT)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Uttar Pradesh", "label_en": "Resident of Uttar Pradesh", "label_hi": "उत्तर प्रदेश की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Widow status", "label_hi": "विधवा स्थिति"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 200000, "label_en": "Annual income <= ₹2,00,000", "label_hi": "वार्षिक आय ₹2,00,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "up_old_age_pension"],
+    "priority": 95,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "death_cert_husband", "name_en": "Husband's Death Certificate", "name_hi": "पति का मृत्यु प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "up_old_age_pension",
+    "name_en": "UP Vridhavastha (Old Age) Pension Yojana",
+    "name_hi": "उत्तर प्रदेश वृद्धावस्था पेंशन योजना",
+    "category": "pension",
+    "level": "state",
+    "state": "Uttar Pradesh",
+    "benefit_display_hi": "₹1,000 प्रति माह (₹12,000/वर्ष DBT)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Uttar Pradesh", "label_en": "Resident of Uttar Pradesh", "label_hi": "उत्तर प्रदेश का निवासी"},
+      {"field": "age", "op": "gte", "value": 60, "label_en": "Age 60 years or above", "label_hi": "आयु 60 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 56460, "label_en": "Rural income <= ₹46,080 / Urban <= ₹56,460", "label_hi": "वार्षिक आय पात्र सीमा के भीतर"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps", "up_nirashrit_mahila_pension"],
+    "priority": 80,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "sewasetu_mcp"
+  },
+  {
+    "id": "mp_ladli_behna",
+    "name_en": "MP Mukhyamantri Ladli Behna Yojana",
+    "name_hi": "मध्य प्रदेश मुख्यमंत्री लाड़ली बहना योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Madhya Pradesh",
+    "benefit_display_hi": "₹1,250 प्रति माह (₹15,000/वर्ष DBT)",
+    "annual_benefit_inr": 15000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Madhya Pradesh", "label_en": "Resident of Madhya Pradesh", "label_hi": "मध्य प्रदेश की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 21, "label_en": "Age 21 years or above", "label_hi": "आयु 21 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 60, "label_en": "Age 60 years or below", "label_hi": "आयु 60 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Family income <= ₹2,50,000/yr", "label_hi": "पारिवारिक आय ₹2,50,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 90,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar + Samagra eKYC", "name_hi": "आधार व समग्र ई-केवाईसी"},
+      {"id": "bank_passbook", "name_en": "DBT-enabled Bank Passbook", "name_hi": "डीबीटी लिंक बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_ayushman_vaya_vandana",
+    "name_en": "Ayushman Bharat Vaya Vandana Card (70+ Universal Health Cover)",
+    "name_hi": "आयुष्मान भारत वय वंदना कार्ड (70+ वरिष्ठ नागरिक स्वास्थ्य बीमा)",
+    "category": "healthcare",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹5,00,000 प्रति वर्ष मुफ्त अस्पताल इलाज (बिना आय सीमा)",
+    "annual_benefit_inr": 500000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 70, "label_en": "Senior citizen aged 70 years or above", "label_hi": "आयु 70 वर्ष या अधिक (बिना आय सीमा)"}
+    ],
+    "excludes": [],
+    "priority": 98,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "age_proof", "name_en": "Age Proof (DOB >= 70 yrs)", "name_hi": "आयु प्रमाण पत्र"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pm_fasal_bima",
+    "name_en": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "name_hi": "प्रधानमंत्री फसल बीमा योजना",
+    "category": "agriculture",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "प्राकृतिक आपदा से फसल नुकसान पर बीमा मुआवजा (~₹25,000/वर्ष सुरक्षा)",
+    "annual_benefit_inr": 25000,
+    "rules": [
+      {"field": "occupation", "op": "eq", "value": "farmer", "label_en": "Active farmer / cultivator", "label_hi": "किसान / कृषक"},
+      {"field": "owns_agricultural_land", "op": "bool", "value": true, "label_en": "Cultivates agricultural land", "label_hi": "कृषि भूमि पर खेती"}
+    ],
+    "excludes": [],
+    "priority": 78,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "land_record", "name_en": "Land Record / Sowing Certificate", "name_hi": "खतौनी / बुवाई प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_kisan_credit_card",
+    "name_en": "Kisan Credit Card (KCC) Subsidized Farm Credit",
+    "name_hi": "किसान क्रेडिट कार्ड (सस्ता कृषि ऋण)",
+    "category": "agriculture",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "4% प्रभावी ब्याज पर ₹3,00,000 तक कृषि ऋण (~₹12,000/वर्ष ब्याज बचत)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "occupation", "op": "eq", "value": "farmer", "label_en": "Farmer / livestock cultivator", "label_hi": "किसान / पशुपालक"},
+      {"field": "owns_agricultural_land", "op": "bool", "value": true, "label_en": "Owns or cultivates agricultural land", "label_hi": "कृषि भूमि उपलब्ध"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 75, "label_en": "Age up to 75 years", "label_hi": "आयु 75 वर्ष तक"}
+    ],
+    "excludes": [],
+    "priority": 72,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "land_record", "name_en": "Land Record / Khatauni", "name_hi": "खतौनी / भूमि रिकॉर्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_pm_kusum",
+    "name_en": "PM-KUSUM Solar Agriculture Pump Subsidy",
+    "name_hi": "पीएम-कुसुम सोलर कृषि पंप सब्सिडी योजना",
+    "category": "energy",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "सोलर पंप पर 60% तक सरकारी सब्सिडी (~₹60,000 सहायता)",
+    "annual_benefit_inr": 60000,
+    "rules": [
+      {"field": "occupation", "op": "eq", "value": "farmer", "label_en": "Registered farmer", "label_hi": "पंजीकृत किसान"},
+      {"field": "owns_agricultural_land", "op": "bool", "value": true, "label_en": "Owns agricultural land for pump installation", "label_hi": "कृषि भूमि का स्वामित्व"}
+    ],
+    "excludes": [],
+    "priority": 68,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "land_record", "name_en": "Land Ownership Record", "name_hi": "भूमि स्वामित्व प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_pm_sym",
+    "name_en": "Pradhan Mantri Shram Yogi Maandhan (PM-SYM)",
+    "name_hi": "प्रधानमंत्री श्रम योगी मानधन पेंशन योजना",
+    "category": "pension",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "60 वर्ष के बाद ₹3,000/माह (₹36,000/वर्ष सुनिश्चित पेंशन)",
+    "annual_benefit_inr": 36000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 40, "label_en": "Entry age up to 40 years", "label_hi": "प्रवेश आयु 40 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 180000, "label_en": "Monthly income <= ₹15,000 (₹1,80,000/yr)", "label_hi": "मासिक आय ₹15,000 तक"},
+      {"field": "occupation", "op": "in", "value": ["daily_wage", "artisan", "homemaker"], "label_en": "Unorganised sector worker", "label_hi": "असंगठित क्षेत्र का श्रमिक"}
+    ],
+    "excludes": [],
+    "priority": 74,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "bank_passbook", "name_en": "Savings Bank Passbook / IFSC", "name_hi": "बचत बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_atal_pension",
+    "name_en": "Atal Pension Yojana (APY)",
+    "name_hi": "अटल पेंशन योजना",
+    "category": "pension",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "60 वर्ष के बाद ₹1,000–₹5,000/माह (₹12,000–₹60,000/वर्ष पेंशन)",
+    "annual_benefit_inr": 36000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 40, "label_en": "Entry age up to 40 years", "label_hi": "प्रवेश आयु 40 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Non-income-tax-paying citizen", "label_hi": "आयकर दाता न हो"}
+    ],
+    "excludes": [],
+    "priority": 62,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Savings Bank / Post Office Account", "name_hi": "बैंक / डाकघर खाता पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_pm_svanidhi",
+    "name_en": "PM SVANidhi Street Vendor Micro-Credit Scheme",
+    "name_hi": "पीएम स्वनिधि रेहड़ी-पटरी विक्रेता ऋण योजना",
+    "category": "skill_credit",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹10,000–₹50,000 बिना गारंटी कार्यशील ऋण + 7% ब्याज सब्सिडी",
+    "annual_benefit_inr": 10000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "occupation", "op": "in", "value": ["daily_wage", "artisan"], "label_en": "Street vendor / daily-wage micro-trader", "label_hi": "रेहड़ी-पटरी विक्रेता / दैनिक कामगार"},
+      {"field": "annual_income_inr", "op": "lte", "value": 200000, "label_en": "Annual income <= ₹2,00,000", "label_hi": "वार्षिक आय ₹2,00,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 66,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pmkvy",
+    "name_en": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY 4.0)",
+    "name_hi": "प्रधानमंत्री कौशल विकास योजना (मुफ्त कौशल प्रशिक्षण)",
+    "category": "employment",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "मुफ्त कौशल प्रशिक्षण + प्रमाणपत्र व रोजगार सहायता (~₹8,000 मूल्य)",
+    "annual_benefit_inr": 8000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 15, "label_en": "Age 15 years or above", "label_hi": "आयु 15 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 45, "label_en": "Age up to 45 years", "label_hi": "आयु 45 वर्ष तक"},
+      {"field": "occupation", "op": "in", "value": ["unemployed", "student", "daily_wage"], "label_en": "Youth / job seeker / student", "label_hi": "बेरोजगार युवा / छात्र / कामगार"}
+    ],
+    "excludes": [],
+    "priority": 64,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_standup_india",
+    "name_en": "Stand-Up India SC/ST Entrepreneurship Loan",
+    "name_hi": "स्टैंड-अप इंडिया (SC/ST उद्यमी ऋण योजना)",
+    "category": "skill_credit",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹10 लाख से ₹1 करोड़ तक नया व्यवसाय ऋण (अनुमानित ₹25,000/वर्ष सहायता)",
+    "annual_benefit_inr": 25000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "caste_category", "op": "in", "value": ["SC", "ST"], "label_en": "Belongs to SC or ST category", "label_hi": "SC या ST श्रेणी"},
+      {"field": "occupation", "op": "in", "value": ["unemployed", "artisan", "daily_wage", "homemaker"], "label_en": "Greenfield enterprise aspirant", "label_hi": "नया व्यवसाय शुरू करने के इच्छुक"}
+    ],
+    "excludes": [],
+    "priority": 63,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "caste_cert", "name_en": "SC/ST Caste Certificate", "name_hi": "जाति प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_pmjjby",
+    "name_en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "name_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+    "category": "insurance",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹436/वर्ष प्रीमियम पर ₹2,00,000 जीवन बीमा सुरक्षा",
+    "annual_benefit_inr": 200000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 50, "label_en": "Enrollment age up to 50 years", "label_hi": "पंजीकरण आयु 50 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 300000, "label_en": "Low/middle-income bank account holder", "label_hi": "पात्र बैंक खाताधारक"}
+    ],
+    "excludes": [],
+    "priority": 55,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Savings Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "central_nfbs",
+    "name_en": "National Family Benefit Scheme (NFBS)",
+    "name_hi": "राष्ट्रीय पारिवारिक लाभ योजना (NFBS)",
+    "category": "household_support",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹20,000 एकमुश्त आर्थिक सहायता (कमाऊ सदस्य के निधन पर)",
+    "annual_benefit_inr": 20000,
+    "rules": [
+      {"field": "marital_status", "op": "eq", "value": "widow", "label_en": "Bereaved BPL household (widow)", "label_hi": "शोकसंतप्त बीपीएल परिवार (विधवा)"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 59, "label_en": "Age under 60 years", "label_hi": "आयु 60 वर्ष से कम"},
+      {"field": "annual_income_inr", "op": "lte", "value": 100000, "label_en": "BPL / low-income household (<= ₹1,00,000/yr)", "label_hi": "बीपीएल / कम आय परिवार"}
+    ],
+    "excludes": [],
+    "priority": 82,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "death_cert_husband", "name_en": "Primary Breadwinner Death Certificate", "name_hi": "मृत्यु प्रमाण पत्र"},
+      {"id": "income_cert", "name_en": "BPL / Income Certificate", "name_hi": "बीपीएल / आय प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "central_pm_mudra",
+    "name_en": "Pradhan Mantri MUDRA Yojana (Shishu Micro-Loan)",
+    "name_hi": "प्रधानमंत्री मुद्रा (शिशु) स्वरोजगार ऋण योजना",
+    "category": "skill_credit",
+    "level": "central",
+    "state": "ALL",
+    "benefit_display_hi": "₹50,000 तक बिना गारंटी स्वरोजगार ऋण",
+    "annual_benefit_inr": 50000,
+    "rules": [
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 65, "label_en": "Age up to 65 years", "label_hi": "आयु 65 वर्ष तक"},
+      {"field": "occupation", "op": "in", "value": ["artisan", "daily_wage", "unemployed"], "label_en": "Non-farm micro-enterprise worker", "label_hi": "लघु स्वरोजगार / कारीगर / कामगार"}
+    ],
+    "excludes": [],
+    "priority": 67,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "mh_majhi_ladki_bahin",
+    "name_en": "Maharashtra Mukhyamantri Majhi Ladki Bahin Yojana",
+    "name_hi": "महाराष्ट्र मुख्यमंत्री माझी लाड़की बहीण योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Maharashtra",
+    "benefit_display_hi": "₹1,500 प्रति माह (₹18,000/वर्ष DBT सहायता)",
+    "annual_benefit_inr": 18000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Maharashtra", "label_en": "Resident of Maharashtra", "label_hi": "महाराष्ट्र की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 21, "label_en": "Age 21 years or above", "label_hi": "आयु 21 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 65, "label_en": "Age 65 years or below", "label_hi": "आयु 65 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Annual family income <= ₹2,50,000", "label_hi": "वार्षिक पारिवारिक आय ₹2,50,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 94,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "residence_proof", "name_en": "Maharashtra Domicile / Ration Card", "name_hi": "महाराष्ट्र निवास प्रमाण / राशन कार्ड"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Aadhaar-Linked Bank Passbook", "name_hi": "आधार-लिंक्ड बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "mh_mjpjay",
+    "name_en": "Maharashtra Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+    "name_hi": "महाराष्ट्र महात्मा ज्योतिराव फुले जन आरोग्य योजना",
+    "category": "healthcare",
+    "level": "state",
+    "state": "Maharashtra",
+    "benefit_display_hi": "₹5,00,000 प्रति वर्ष कैशलेस स्वास्थ्य बीमा",
+    "annual_benefit_inr": 500000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Maharashtra", "label_en": "Resident of Maharashtra", "label_hi": "महाराष्ट्र निवासी"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Eligible Maharashtra household", "label_hi": "पात्र महाराष्ट्र परिवार"}
+    ],
+    "excludes": [],
+    "priority": 90,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "ration_card", "name_en": "Yellow / Orange / White Ration Card", "name_hi": "राशन कार्ड"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "jh_maiya_samman",
+    "name_en": "Jharkhand Mukhyamantri Maiya Samman Yojana",
+    "name_hi": "झारखंड मुख्यमंत्री मंईयां सम्मान योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Jharkhand",
+    "benefit_display_hi": "₹2,500 प्रति माह (₹30,000/वर्ष DBT सहायता)",
+    "annual_benefit_inr": 30000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Jharkhand", "label_en": "Resident of Jharkhand", "label_hi": "झारखंड की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 50, "label_en": "Age 50 years or below", "label_hi": "आयु 50 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 800000, "label_en": "Non-tax-paying family (<= ₹8,00,000/yr)", "label_hi": "वार्षिक आय ₹8,00,000 तक"},
+      {"field": "has_ration_card", "op": "bool", "value": true, "label_en": "Valid Jharkhand Ration Card", "label_hi": "वैध झारखंड राशन कार्ड"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps"],
+    "priority": 96,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "ration_card", "name_en": "Jharkhand Ration Card", "name_hi": "झारखंड राशन कार्ड"},
+      {"id": "bank_passbook", "name_en": "Aadhaar-Linked Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "wb_lakshmir_bhandar",
+    "name_en": "West Bengal Lakshmir Bhandar Scheme",
+    "name_hi": "पश्चिम बंगाल लक्ष्मी भंडार योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "West Bengal",
+    "benefit_display_hi": "₹1,500–₹1,700 प्रति माह (₹18,000/वर्ष महिला सहायता)",
+    "annual_benefit_inr": 18000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "West Bengal", "label_en": "Resident of West Bengal", "label_hi": "पश्चिम बंगाल की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 25, "label_en": "Age 25 years or above", "label_hi": "आयु 25 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 60, "label_en": "Age 60 years or below", "label_hi": "आयु 60 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Non-government / non-taxpayer household", "label_hi": "पात्र गैर-आयकर परिवार"}
+    ],
+    "excludes": [],
+    "priority": 94,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "bank_passbook", "name_en": "Single-Holder Bank Passbook", "name_hi": "बैंक पासबुक"},
+      {"id": "residence_proof", "name_en": "Swasthya Sathi / Residence Proof", "name_hi": "स्वास्थ्य साथी / निवास प्रमाण"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "wb_swasthya_sathi",
+    "name_en": "West Bengal Swasthya Sathi Health Scheme",
+    "name_hi": "पश्चिम बंगाल स्वास्थ्य साथी बीमा योजना",
+    "category": "healthcare",
+    "level": "state",
+    "state": "West Bengal",
+    "benefit_display_hi": "₹5,00,000 प्रति वर्ष कैशलेस परिवार स्वास्थ्य बीमा",
+    "annual_benefit_inr": 500000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "West Bengal", "label_en": "Resident of West Bengal", "label_hi": "पश्चिम बंगाल निवासी"},
+      {"field": "annual_income_inr", "op": "lte", "value": 500000, "label_en": "Resident family without govt medical cover", "label_hi": "पात्र पश्चिम बंगाल परिवार"}
+    ],
+    "excludes": [],
+    "priority": 90,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "residence_proof", "name_en": "West Bengal Residence Proof", "name_hi": "निवास प्रमाण पत्र"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "ka_gruha_lakshmi",
+    "name_en": "Karnataka Gruha Lakshmi Yojana",
+    "name_hi": "कर्नाटक गृह लक्ष्मी योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Karnataka",
+    "benefit_display_hi": "₹2,000 प्रति माह (₹24,000/वर्ष महिला मुखिया सहायता)",
+    "annual_benefit_inr": 24000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Karnataka", "label_en": "Resident of Karnataka", "label_hi": "कर्नाटक की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female head of household", "label_hi": "परिवार की महिला मुखिया"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "has_ration_card", "op": "bool", "value": true, "label_en": "Listed on BPL/APL/Antyodaya Ration Card", "label_hi": "राशन कार्ड में नाम दर्ज"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Non-income-tax / non-GST household", "label_hi": "गैर-आयकर परिवार"}
+    ],
+    "excludes": [],
+    "priority": 95,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "ration_card", "name_en": "Karnataka Ration Card", "name_hi": "कर्नाटक राशन कार्ड"},
+      {"id": "bank_passbook", "name_en": "Aadhaar-Linked Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "ka_yuva_nidhi",
+    "name_en": "Karnataka Yuva Nidhi Unemployment Assistance",
+    "name_hi": "कर्नाटक युवा निधि बेरोजगारी सहायता योजना",
+    "category": "employment",
+    "level": "state",
+    "state": "Karnataka",
+    "benefit_display_hi": "₹3,000 प्रति माह स्नातक सहायता (₹36,000/वर्ष)",
+    "annual_benefit_inr": 36000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Karnataka", "label_en": "Domicile of Karnataka", "label_hi": "कर्नाटक निवासी"},
+      {"field": "occupation", "op": "eq", "value": "unemployed", "label_en": "Unemployed graduate / diploma youth", "label_hi": "बेरोजगार स्नातक / डिप्लोमा युवा"},
+      {"field": "age", "op": "gte", "value": 21, "label_en": "Age 21 years or above", "label_hi": "आयु 21 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 35, "label_en": "Age up to 35 years", "label_hi": "आयु 35 वर्ष तक"}
+    ],
+    "excludes": [],
+    "priority": 80,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "residence_proof", "name_en": "Karnataka Domicile Certificate", "name_hi": "निवास प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "tn_magalir_urimai",
+    "name_en": "Tamil Nadu Kalaignar Magalir Urimai Thogai (KMUT)",
+    "name_hi": "तमिलनाडु कलैगनार मगलिर उरिमाई थोगई योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Tamil Nadu",
+    "benefit_display_hi": "₹1,000 प्रति माह (₹12,000/वर्ष महिला मुखिया DBT)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Tamil Nadu", "label_en": "Resident of Tamil Nadu", "label_hi": "तमिलनाडु की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female head of household", "label_hi": "परिवार की महिला मुखिया"},
+      {"field": "age", "op": "gte", "value": 21, "label_en": "Age 21 years or above", "label_hi": "आयु 21 वर्ष या अधिक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Annual family income <= ₹2,50,000", "label_hi": "पारिवारिक आय ₹2,50,000 तक"},
+      {"field": "has_ration_card", "op": "bool", "value": true, "label_en": "Valid Tamil Nadu Family Ration Card", "label_hi": "वैध परिवार राशन कार्ड"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps"],
+    "priority": 92,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "ration_card", "name_en": "Tamil Nadu Family Ration Card", "name_hi": "राशन कार्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "od_subhadra_yojana",
+    "name_en": "Odisha Subhadra Yojana",
+    "name_hi": "ओडिशा सुभद्रा महिला सहायता योजना",
+    "category": "household_support",
+    "level": "state",
+    "state": "Odisha",
+    "benefit_display_hi": "₹10,000 प्रति वर्ष (2 किस्तों में ₹5,000 DBT)",
+    "annual_benefit_inr": 10000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Odisha", "label_en": "Resident of Odisha", "label_hi": "ओडिशा की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female applicant", "label_hi": "महिला आवेदक"},
+      {"field": "age", "op": "gte", "value": 21, "label_en": "Age 21 years or above", "label_hi": "आयु 21 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 59, "label_en": "Age below 60 years", "label_hi": "आयु 60 वर्ष से कम"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Annual family income <= ₹2,50,000", "label_hi": "पारिवारिक आय ₹2,50,000 तक"}
+    ],
+    "excludes": ["central_ignoaps", "central_ignwps"],
+    "priority": 92,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "ration_card", "name_en": "NFSA / SFSS Ration Card or Income Proof", "name_hi": "राशन कार्ड / आय प्रमाण"},
+      {"id": "bank_passbook", "name_en": "DBT-Enabled Single-Holder Bank Passbook", "name_hi": "डीबीटी बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "gj_vahli_dikri",
+    "name_en": "Gujarat Vahli Dikri Yojana",
+    "name_hi": "गुजरात व्हाली दीकरी (बेटी सहायता) योजना",
+    "category": "girl_child",
+    "level": "state",
+    "state": "Gujarat",
+    "benefit_display_hi": "बेटी की शिक्षा व उच्च अध्ययन हेतु कुल ₹1,10,000 सहायता",
+    "annual_benefit_inr": 11000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Gujarat", "label_en": "Resident of Gujarat", "label_hi": "गुजरात निवासी"},
+      {"field": "family_status", "op": "contains", "value": "girl_child", "label_en": "Girl child in household", "label_hi": "परिवार में बालिका संतान"},
+      {"field": "dependents_count", "op": "gte", "value": 1, "label_en": "At least 1 dependent child", "label_hi": "कम से कम 1 आश्रित संतान"},
+      {"field": "annual_income_inr", "op": "lte", "value": 200000, "label_en": "Annual family income <= ₹2,00,000", "label_hi": "वार्षिक आय ₹2,00,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 84,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Parents Aadhaar Card", "name_hi": "माता-पिता का आधार कार्ड"},
+      {"id": "birth_cert_girl", "name_en": "Girl Child Birth Certificate", "name_hi": "बालिका का जन्म प्रमाण पत्र"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "as_nijut_moina",
+    "name_en": "Assam Nijut Moina 2.0 Girl Student Assistance",
+    "name_hi": "असम निजुत मोइना 2.0 छात्रा सहायता योजना",
+    "category": "education",
+    "level": "state",
+    "state": "Assam",
+    "benefit_display_hi": "₹1,000–₹2,500/माह (₹10,000–₹25,000/वर्ष छात्रा DBT)",
+    "annual_benefit_inr": 12500,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Assam", "label_en": "Resident of Assam", "label_hi": "असम की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female student", "label_hi": "छात्रा आवेदक"},
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "Enrolled in HS / UG / PG govt institution", "label_hi": "उच्च माध्यमिक / कॉलेज में अध्ययनरत"},
+      {"field": "age", "op": "gte", "value": 15, "label_en": "Age 15 years or above", "label_hi": "आयु 15 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 26, "label_en": "Age up to 26 years", "label_hi": "आयु 26 वर्ष तक"}
+    ],
+    "excludes": [],
+    "priority": 88,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / Age Proof", "name_hi": "आधार कार्ड / आयु प्रमाण"},
+      {"id": "residence_proof", "name_en": "Assam Domicile / PRC", "name_hi": "असम निवास प्रमाण पत्र"},
+      {"id": "school_cert", "name_en": "College / School Admission Receipt", "name_hi": "प्रवेश रसीद / पिछली मार्कशीट"},
+      {"id": "bank_passbook", "name_en": "Student Bank Passbook", "name_hi": "छात्रा की बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "rj_kali_bai_scooty",
+    "name_en": "Rajasthan Kali Bai Bheel Medhavi Chhatra Scooty Yojana",
+    "name_hi": "राजस्थान कालीबाई भील मेधावी छात्रा स्कूटी योजना",
+    "category": "education",
+    "level": "state",
+    "state": "Rajasthan",
+    "benefit_display_hi": "मेधावी छात्राओं को मुफ्त स्कूटी (~₹65,000 मूल्य)",
+    "annual_benefit_inr": 65000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Rajasthan", "label_en": "Resident of Rajasthan", "label_hi": "राजस्थान की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female student", "label_hi": "छात्रा आवेदक"},
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "Enrolled college/board student", "label_hi": "अध्ययनरत छात्रा"},
+      {"field": "annual_income_inr", "op": "lte", "value": 250000, "label_en": "Annual family income <= ₹2,50,000", "label_hi": "पारिवारिक आय ₹2,50,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 82,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Jan Aadhaar / Aadhaar Card", "name_hi": "जन आधार / आधार कार्ड"},
+      {"id": "school_cert", "name_en": "12th Marksheet & College Admission Proof", "name_hi": "12वीं मार्कशीट व कॉलेज प्रवेश प्रमाण"},
+      {"id": "income_cert", "name_en": "Income Certificate", "name_hi": "आय प्रमाण पत्र"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "up_kanya_sumangala",
+    "name_en": "UP Mukhyamantri Kanya Sumangala Yojana",
+    "name_hi": "उत्तर प्रदेश मुख्यमंत्री कन्या सुमंगला योजना",
+    "category": "girl_child",
+    "level": "state",
+    "state": "Uttar Pradesh",
+    "benefit_display_hi": "बेटी के जन्म से स्नातक तक कुल ₹25,000 (6 किस्तों में)",
+    "annual_benefit_inr": 25000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Uttar Pradesh", "label_en": "Resident of Uttar Pradesh", "label_hi": "उत्तर प्रदेश निवासी"},
+      {"field": "family_status", "op": "contains", "value": "girl_child", "label_en": "Girl child in household", "label_hi": "परिवार में बालिका संतान"},
+      {"field": "dependents_count", "op": "gte", "value": 1, "label_en": "At least 1 dependent child", "label_hi": "कम से कम 1 आश्रित संतान"},
+      {"field": "annual_income_inr", "op": "lte", "value": 300000, "label_en": "Annual family income <= ₹3,00,000", "label_hi": "वार्षिक आय ₹3,00,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 86,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Guardian Aadhaar Card", "name_hi": "अभिभावक आधार कार्ड"},
+      {"id": "birth_cert_girl", "name_en": "Girl Child Birth Certificate", "name_hi": "बालिका का जन्म प्रमाण पत्र"},
+      {"id": "residence_proof", "name_en": "UP Residence Proof", "name_hi": "निवास प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "up_krishi_yantra",
+    "name_en": "UP Krishi Yantra Anudan (Farm Machinery Subsidy)",
+    "name_hi": "उत्तर प्रदेश कृषि यंत्र अनुदान योजना",
+    "category": "agriculture",
+    "level": "state",
+    "state": "Uttar Pradesh",
+    "benefit_display_hi": "कृषि यंत्रों पर 50% तक सब्सिडी (~₹40,000 सहायता)",
+    "annual_benefit_inr": 40000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Uttar Pradesh", "label_en": "Resident farmer of Uttar Pradesh", "label_hi": "उत्तर प्रदेश का किसान"},
+      {"field": "occupation", "op": "eq", "value": "farmer", "label_en": "Active farmer", "label_hi": "पंजीकृत किसान"},
+      {"field": "owns_agricultural_land", "op": "bool", "value": true, "label_en": "Owns cultivable agricultural land", "label_hi": "कृषि भूमि का स्वामित्व"}
+    ],
+    "excludes": [],
+    "priority": 74,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "land_record", "name_en": "UP Khatauni / Land Record", "name_hi": "खतौनी / भूमि रिकॉर्ड"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "br_student_credit_card",
+    "name_en": "Bihar Student Credit Card Yojana",
+    "name_hi": "बिहार स्टूडेंट क्रेडिट कार्ड योजना",
+    "category": "education",
+    "level": "state",
+    "state": "Bihar",
+    "benefit_display_hi": "उच्च शिक्षा हेतु ₹4,00,000 तक 1%–4% ब्याज पर शिक्षा ऋण",
+    "annual_benefit_inr": 50000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Bihar", "label_en": "Resident of Bihar", "label_hi": "बिहार निवासी"},
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "12th-pass student pursuing higher education", "label_hi": "उच्च शिक्षा हेतु अध्ययनरत छात्र"},
+      {"field": "age", "op": "gte", "value": 18, "label_en": "Age 18 years or above", "label_hi": "आयु 18 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 25, "label_en": "Age up to 25 years", "label_hi": "आयु 25 वर्ष तक"}
+    ],
+    "excludes": [],
+    "priority": 78,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "school_cert", "name_en": "12th Marksheet & Admission Letter", "name_hi": "12वीं मार्कशीट व प्रवेश पत्र"},
+      {"id": "residence_proof", "name_en": "Bihar Residence Certificate", "name_hi": "बिहार निवास प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Bank Passbook", "name_hi": "बैंक पासबुक"}
+    ],
+    "submission_mode": "guided_link"
+  },
+  {
+    "id": "br_kanya_utthan",
+    "name_en": "Bihar Mukhyamantri Kanya Utthan Yojana (Snatak)",
+    "name_hi": "बिहार मुख्यमंत्री कन्या उत्थान (स्नातक प्रोत्साहन) योजना",
+    "category": "education",
+    "level": "state",
+    "state": "Bihar",
+    "benefit_display_hi": "स्नातक उत्तीर्ण छात्राओं को ₹50,000 एकमुश्त प्रोत्साहन राशि",
+    "annual_benefit_inr": 50000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Bihar", "label_en": "Resident of Bihar", "label_hi": "बिहार की निवासी"},
+      {"field": "gender", "op": "eq", "value": "female", "label_en": "Female student", "label_hi": "छात्रा आवेदक"},
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "Graduate / higher-education student", "label_hi": "कॉलेज / स्नातक छात्रा"},
+      {"field": "age", "op": "gte", "value": 16, "label_en": "Age 16 years or above", "label_hi": "आयु 16 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 25, "label_en": "Age up to 25 years", "label_hi": "आयु 25 वर्ष तक"}
+    ],
+    "excludes": [],
+    "priority": 86,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड"},
+      {"id": "school_cert", "name_en": "Graduation Marksheet / College ID", "name_hi": "स्नातक अंकपत्र / कॉलेज प्रमाण"},
+      {"id": "residence_proof", "name_en": "Bihar Residence Certificate", "name_hi": "निवास प्रमाण पत्र"},
+      {"id": "bank_passbook", "name_en": "Student Bank Passbook", "name_hi": "छात्रा की बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "up_post_matric_scholarship",
+    "name_en": "UP Post-Matric Scholarship & Fee Reimbursement Scheme",
+    "name_hi": "उत्तर प्रदेश दशमोत्तर छात्रवृत्ति एवं शुल्क प्रतिपूर्ति योजना",
+    "category": "education",
+    "level": "state",
+    "state": "Uttar Pradesh",
+    "benefit_display_hi": "₹10,000–₹35,000 प्रति वर्ष छात्रवृत्ति व फीस प्रतिपूर्ति",
+    "annual_benefit_inr": 15000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Uttar Pradesh", "label_en": "Domicile of Uttar Pradesh", "label_hi": "उत्तर प्रदेश का निवासी"},
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "Enrolled post-matric / college student", "label_hi": "कॉलेज / उच्च शिक्षा विद्यार्थी"},
+      {"field": "age", "op": "gte", "value": 15, "label_en": "Age 15 years or above", "label_hi": "आयु 15 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 30, "label_en": "Age up to 30 years", "label_hi": "आयु 30 वर्ष तक"},
+      {"field": "annual_income_inr", "op": "lte", "value": 200000, "label_en": "Annual family income <= ₹2,00,000 (₹2.5L for SC/ST)", "label_hi": "वार्षिक पारिवारिक आय ₹2,00,000 तक"}
+    ],
+    "excludes": [],
+    "priority": 88,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card / eKYC", "name_hi": "आधार कार्ड / ई-केवाईसी"},
+      {"id": "income_cert", "name_en": "UP Income Certificate", "name_hi": "आय प्रमाण पत्र"},
+      {"id": "school_cert", "name_en": "College Admission & Fee Receipt", "name_hi": "कॉलेज प्रवेश व फीस रसीद"},
+      {"id": "bank_passbook", "name_en": "Aadhaar-Seeded Bank Passbook", "name_hi": "आधार-लिंक्ड बैंक पासबुक"}
+    ],
+    "submission_mode": "csc_pdf"
+  },
+  {
+    "id": "up_swami_vivekananda_tablet",
+    "name_en": "UP Swami Vivekananda Yuva Sashaktikaran (Free Tablet) Yojana",
+    "name_hi": "उत्तर प्रदेश स्वामी विवेकानंद युवा सशक्तिकरण (मुफ्त टैबलेट) योजना",
+    "category": "education",
+    "level": "state",
+    "state": "Uttar Pradesh",
+    "benefit_display_hi": "मुफ्त टैबलेट + DigiShakti ई-लर्निंग एक्सेस (~₹12,000 मूल्य)",
+    "annual_benefit_inr": 12000,
+    "rules": [
+      {"field": "state", "op": "eq", "value": "Uttar Pradesh", "label_en": "Enrolled in recognized UP institution", "label_hi": "उत्तर प्रदेश संस्थान में अध्ययनरत"},
+      {"field": "occupation", "op": "eq", "value": "student", "label_en": "UG / PG / Diploma / Technical / Skill student", "label_hi": "स्नातक / डिप्लोमा / तकनीकी छात्र"},
+      {"field": "age", "op": "gte", "value": 17, "label_en": "Age 17 years or above", "label_hi": "आयु 17 वर्ष या अधिक"},
+      {"field": "age", "op": "lte", "value": 30, "label_en": "Age up to 30 years", "label_hi": "आयु 30 वर्ष तक"}
+    ],
+    "excludes": [],
+    "priority": 86,
+    "required_docs": [
+      {"id": "aadhaar", "name_en": "Aadhaar Card (DigiShakti eKYC)", "name_hi": "आधार कार्ड (डिजीशक्ति ई-केवाईसी)"},
+      {"id": "school_cert", "name_en": "College ID & Enrollment Number", "name_hi": "कॉलेज आईडी व नामांकन संख्या"}
+    ],
+    "submission_mode": "guided_link"
+  }
+]
