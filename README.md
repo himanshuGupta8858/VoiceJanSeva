@@ -1,6 +1,20 @@
 # VoiceJanSeva — Voice-First Indian Welfare & SewaSetu Assistant
 
-**VoiceJanSeva** helps low-literacy rural citizens speaking Hindi and regional dialects discover every government welfare scheme they qualify for, verify document readiness, submit live pension applications via the **SewaSetu MCP** connector, and download a **pre-filled CSC PDF** — all through a natural phone-call interface.
+**VoiceJanSeva** helps low-literacy rural citizens speaking Hindi and regional dialects discover every government welfare scheme they qualify for, verify document readiness, submit live pension applications via the **SewaSetu MCP** connector, and download a **pre-filled CSC PDF** with a **Zero-Literacy Last-Mile Pack** (vernacular Audio Brief, QR Receipt & 1-tap WhatsApp summary) — all through a natural phone-call interface.
+
+---
+
+## Live Deployment & Video Walkthrough
+
+| Resource | Live Link |
+| :--- | :--- |
+| **Live Web App (Vercel)** | **[https://voice-jan-seva.vercel.app](https://voice-jan-seva.vercel.app)** |
+| **Live Backend Health (Railway)** | **[https://voicejanseva-production.up.railway.app/api/health](https://voicejanseva-production.up.railway.app/api/health)** |
+| **Full AI-Narrated Video Demo (2m 43s)** | **[https://www.youtube.com/watch?v=b7eFztj05N8](https://www.youtube.com/watch?v=b7eFztj05N8)** |
+
+[![VoiceJanSeva Live Demo Preview](./assets/demo_preview.gif)](https://www.youtube.com/watch?v=b7eFztj05N8)
+
+> **▶ [Watch the Full 2m 43s Demo With Sarvam AI Voice & Live Hindi Audio Brief on YouTube](https://www.youtube.com/watch?v=b7eFztj05N8)** · **[Try Live App (No Mic Required — Click Preset 1)](https://voice-jan-seva.vercel.app)**
 
 ---
 
@@ -36,7 +50,8 @@
 │  ├── rule_engine.py    -> Deterministic Tri-State Matcher (54 Schemes)    │
 │  ├── mcp_client.py     -> Official MCP SSE Client (Citizen & Officer) +   │
 │  │                        SQLite Simulator Fallback (8s timeout)          │
-│  ├── pdf_generator.py  -> ReportLab Pre-Filled CSC PDF + Checklist        │
+│  ├── pdf_generator.py  -> ReportLab Pre-Filled CSC PDF + Vector QR Code    │
+│  ├── last_mile.py      -> Audio Brief, QR HTML Receipt & WhatsApp Share    │
 │  └── db.py             -> SQLite (WAL mode) Persistence                   │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -95,7 +110,7 @@ cd frontend
 npm install
 npm run dev
 
-# 3. Run backend test suite (29 tests)
+# 3. Run backend test suite (34 tests)
 python -m pytest backend/tests/ -v
 ```
 
